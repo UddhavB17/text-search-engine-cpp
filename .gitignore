@@ -1,0 +1,4 @@
+search_engine
+*.o
+*.out
+.DS_Store
